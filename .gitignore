@@ -1,0 +1,27 @@
+# Compiled binaries
+sync_file_server
+epoll_file_server
+uring_file_server
+epoll_check
+a.out
+
+# Object files
+*.o
+*.dSYM/
+
+# Test files
+testfile.bin
+tiny.txt
+small.bin
+medium.bin
+large.bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
