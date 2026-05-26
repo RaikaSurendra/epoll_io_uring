@@ -1,0 +1,2 @@
+Hello from the file server!
+This is a plain text test file.
